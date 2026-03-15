@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Transcript",
+  "type": "object",
+  "properties": {
+    "text": { "type": "string" },
+    "is_final": { "type": "boolean" },
+    "start_ms": { "type": "number" },
+    "end_ms": { "type": "number" },
+    "speaker": { "type": ["string", "null"] }
+  },
+  "required": ["text", "is_final", "start_ms", "end_ms"]
+}

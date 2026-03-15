@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DiarizationSegment",
+  "type": "object",
+  "properties": {
+    "speaker": { "type": "string" },
+    "start_ms": { "type": "number" },
+    "end_ms": { "type": "number" }
+  },
+  "required": ["speaker", "start_ms", "end_ms"]
+}
